@@ -1,4 +1,6 @@
 * Swap navigation over to React pages
+* Remove edit restrictions in Scenario Mode (requires full SQL conversion)
+* Edit Resource/Labor capacity per record instead of at model level
 * Create what-if session variable to utilize React Pages for Scenarios
 * Enable "quick" Scenario button
 * Fix scenario page UI
