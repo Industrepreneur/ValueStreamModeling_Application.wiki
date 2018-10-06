@@ -13,8 +13,8 @@
 * CONVERT all pages to Single-Page React
 * Convert analysis and optimization pages
 * Convert hover drop-down for in-page controls to click drawer or click drop & implement click-off (or put in left drawer?)
+* REPLACE GOOGLE CHARTS WITH OTHER LIBRARY
 * Verify both the filter and table drawers for chart pages have click-off
 * Add and manage session variable for model name, is modified, is saved
 * CONVERT EVERYTHING TO SQL OR SQL-LITE
 * WRAP IN ELECTRON
-17. 
